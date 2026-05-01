@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (in case you ever add tooling)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm/
+
+# Build / release artifacts
+dist/
+build/
+*.zip
+*.crx
+*.pem
+
+# Logs
+*.log
+
+# Personal vault exports — never commit these to a public repo, they may
+# contain real names, emails, addresses, or templates with PII.
+Setting Exports/
+keyprompt-vault-*.json
+*.vault.json
+
+# OS / system
+Thumbs.db
+ehthumbs.db
+Desktop.ini

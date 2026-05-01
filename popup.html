@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>KeyPrompt</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+
+<body>
+  <header class="hdr">
+    <div class="brand">
+      <span class="logo">🔑</span>
+      <span class="name">KeyPrompt</span>
+    </div>
+    <a id="coffee" class="coffee" href="https://www.buymeacoffee.com/paulgoinsdesign" target="_blank"
+      rel="noopener noreferrer" title="If KeyPrompt saves you time, buy me a coffee ☕">☕ Coffee</a>
+  </header>
+
+  <main id="sections" class="sections">
+    <!-- Sections rendered by popup.js -->
+  </main>
+
+  <footer class="ftr">
+    <button id="addSection" class="btn-secondary">+ Section</button>
+    <div class="ftr-right">
+      <button id="importBtn" class="btn-secondary">Import</button>
+      <button id="exportBtn" class="btn-secondary">Export</button>
+    </div>
+    <!-- Hidden file input — `Import` triggers a click on this. -->
+    <input id="importFile" type="file" accept="application/json,.json" hidden />
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>
